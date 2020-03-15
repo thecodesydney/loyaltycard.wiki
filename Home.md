@@ -2,3 +2,4 @@
 
 1. [About the project](https://github.com/thecodesydney/loyaltycard/wiki/About-the-project)
 2. [Requirements Specification](https://github.com/thecodesydney/loyaltycard/wiki/Requirements-Specification)
+3. [Draft - JSON Response](https://github.com/thecodesydney/loyaltycard/wiki/Draft-JSON-Response)
